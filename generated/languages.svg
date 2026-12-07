@@ -16,36 +16,36 @@
   
   <clipPath id="barClip"><rect x="24" y="78" width="712" height="10" rx="5"/></clipPath>
   <rect x="24" y="78" width="712" height="10" rx="5" fill="#21262d"/>
-  <g clip-path="url(#barClip)"><rect x="24" y="78" width="263.91" height="10" fill="#3178c6"/>
-<rect x="287.9062361352235" y="78" width="149.24" height="10" fill="#f05138"/>
-<rect x="437.14327625076896" y="78" width="89.46" height="10" fill="#7f52ff"/>
-<rect x="526.6076152308628" y="78" width="73.29" height="10" fill="#336791"/>
-<rect x="599.8949142057029" y="78" width="71.16" height="10" fill="#89e051"/>
-<rect x="671.0555433287898" y="78" width="51.53" height="10" fill="#ff3e00"/></g>
+  <g clip-path="url(#barClip)"><rect x="24" y="78" width="260.80" height="10" fill="#3178c6"/>
+<rect x="284.8016614663273" y="78" width="147.48" height="10" fill="#f05138"/>
+<rect x="432.2830873865099" y="78" width="88.41" height="10" fill="#7f52ff"/>
+<rect x="520.6949740841771" y="78" width="78.70" height="10" fill="#89e051"/>
+<rect x="599.3943931456588" y="78" width="72.43" height="10" fill="#336791"/>
+<rect x="671.8195454153617" y="78" width="50.92" height="10" fill="#ff3e00"/></g>
   <g>
       <circle cx="24" cy="118" r="5" fill="#3178c6"/>
       <text class="small" x="38" y="122">TypeScript</text>
-      <text class="muted" x="38" y="138">37.1%</text>
+      <text class="muted" x="38" y="138">36.6%</text>
     </g>
 <g>
       <circle cx="262" cy="118" r="5" fill="#f05138"/>
       <text class="small" x="276" y="122">Swift</text>
-      <text class="muted" x="276" y="138">21.0%</text>
+      <text class="muted" x="276" y="138">20.7%</text>
     </g>
 <g>
       <circle cx="500" cy="118" r="5" fill="#7f52ff"/>
       <text class="small" x="514" y="122">Kotlin</text>
-      <text class="muted" x="514" y="138">12.6%</text>
+      <text class="muted" x="514" y="138">12.4%</text>
     </g>
 <g>
-      <circle cx="24" cy="152" r="5" fill="#336791"/>
-      <text class="small" x="38" y="156">PLpgSQL</text>
-      <text class="muted" x="38" y="172">10.3%</text>
+      <circle cx="24" cy="152" r="5" fill="#89e051"/>
+      <text class="small" x="38" y="156">Shell</text>
+      <text class="muted" x="38" y="172">11.1%</text>
     </g>
 <g>
-      <circle cx="262" cy="152" r="5" fill="#89e051"/>
-      <text class="small" x="276" y="156">Shell</text>
-      <text class="muted" x="276" y="172">10.0%</text>
+      <circle cx="262" cy="152" r="5" fill="#336791"/>
+      <text class="small" x="276" y="156">PLpgSQL</text>
+      <text class="muted" x="276" y="172">10.2%</text>
     </g>
 <g>
       <circle cx="500" cy="152" r="5" fill="#ff3e00"/>
